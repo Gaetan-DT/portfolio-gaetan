@@ -360,6 +360,14 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .link:hover { border-color: var(--accent); }
 
+.link--soon {
+  color: var(--text-muted);
+  font-weight: 600;
+  font-size: var(--fs-small);
+  cursor: default;
+  opacity: 0.6;
+}
+
 /* Tags / chips */
 .tags, .chips { display: flex; flex-wrap: wrap; gap: var(--space-1); }
 
