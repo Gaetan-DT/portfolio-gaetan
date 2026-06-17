@@ -308,6 +308,18 @@ ul { margin: 0; padding: 0; list-style: none; }
 
 .card__media { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 
+.card__media--logo {
+  object-fit: contain;
+  padding: 2.5rem 3.5rem;
+  background: #ffffff;
+}
+
+.card__media--logo-dark {
+  object-fit: contain;
+  padding: 2.5rem 3.5rem;
+  background: #1e1e1e;
+}
+
 .card__body {
   display: flex;
   flex-direction: column;
@@ -316,6 +328,18 @@ ul { margin: 0; padding: 0; list-style: none; }
 }
 
 .card__title { font-size: var(--fs-h3); }
+
+/* Kakeru banner: swap image on theme change */
+.kakeru-banner--light { display: none; }
+[data-theme="light"] .kakeru-banner--dark { display: none; }
+[data-theme="light"] .kakeru-banner--light { display: block; }
+
+.card__title-ja {
+  font-size: 0.85em;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-left: 0.35em;
+}
 
 .card__text { margin: 0; color: var(--text-muted); }
 

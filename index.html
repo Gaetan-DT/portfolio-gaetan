@@ -92,8 +92,8 @@
           <p class="hero__eyebrow">Développeur Android · Lyon, France</p>
           <h1 class="hero__title">Gaëtan De&nbsp;Toffoli</h1>
           <p class="hero__lead">
-            Mobile Developer chez PayXpert. Je conçois des applications Android natives —
-            des terminaux de paiement aux apps grand public — en Kotlin et Jetpack&nbsp;Compose.
+            Mobile Developer chez PayXpert. Je conçois des applications Android natives en Kotlin
+            et Jetpack&nbsp;Compose, des terminaux de paiement aux apps grand public.
           </p>
           <div class="hero__cta">
             <a class="btn btn--primary" href="#projects">Voir mes projets</a>
@@ -101,7 +101,7 @@
           </div>
         </div>
         <div class="hero__media reveal">
-          <img class="hero__avatar" src="assets/avatar.svg" width="280" height="280"
+          <img class="hero__avatar" src="assets/avatar.jpg" width="280" height="280"
                alt="Portrait de Gaëtan De Toffoli">
         </div>
       </div>
@@ -117,30 +117,60 @@
 
         <ul class="cards">
           <li class="card reveal">
-            <img class="card__media" src="assets/project-1.svg" width="640" height="360"
-                 alt="Aperçu de l'application Android de localisation des places PMR">
+            <img class="card__media kakeru-banner kakeru-banner--dark" src="assets/project-kakeru-dark.png" width="640" height="360"
+                 alt="Bannière de Kakeru, application mobile d'apprentissage de l'écriture des kanji">
+            <img class="card__media kakeru-banner kakeru-banner--light" src="assets/project-kakeru-light.png" width="640" height="360"
+                 aria-hidden="true">
             <div class="card__body">
-              <h3 class="card__title">Application PMR (Android)</h3>
+              <h3 class="card__title">Kakeru <span class="card__title-ja">書ける</span></h3>
               <p class="card__text">
-                Application d'aide aux personnes à mobilité réduite pour localiser les places de
-                stationnement PMR à proximité, avec carte et géolocalisation. Publiée sur le
-                Play&nbsp;Store (10&nbsp;000+ téléchargements).
+                Application mobile d'apprentissage de l'écriture des kanji japonais. L'utilisateur
+                trace les kanjis à la main et progresse grâce à un système de répétition espacée
+                (SRS) hybride WaniKani&nbsp;+&nbsp;SM-2. Disponible sur Android et iOS via Kotlin
+                Multiplatform.
               </p>
               <ul class="tags">
-                <li class="tag">Kotlin</li>
-                <li class="tag">Jetpack Compose</li>
-                <li class="tag">Google Maps</li>
-                <li class="tag">KMP</li>
+                <li class="tag">Kotlin Multiplatform</li>
+                <li class="tag">Compose Multiplatform</li>
+                <li class="tag">Firebase</li>
+                <li class="tag">Room</li>
+                <li class="tag">Koin</li>
+                <li class="tag">Material 3</li>
               </ul>
               <div class="card__links">
-                <!-- TODO: remplacer par le lien réel de la fiche Play Store -->
-                <a class="link" href="#" target="_blank" rel="noopener">Google Play</a>
+                <a class="link" href="https://play.google.com/store/apps/details?id=com.gdt.learnkanjiwriting&hl=en" target="_blank" rel="noopener">Google Play</a>
               </div>
+              <p class="card__note">Depuis juil. 2025 · Projet personnel · En cours</p>
             </div>
           </li>
 
           <li class="card reveal">
-            <img class="card__media" src="assets/project-2.svg" width="640" height="360"
+            <img class="card__media card__media--logo" src="assets/payxpert-logo.png" width="640" height="360"
+                 alt="Logo PayXpert">
+            <div class="card__body">
+              <h3 class="card__title">Terminaux de paiement chez PayXpert</h3>
+              <p class="card__text">
+                Maintenance et évolution d'applications Android embarquées sur terminaux de paiement
+                (Castles, Sunmi) chez PayXpert, fintech spécialisée dans les solutions de paiement
+                pour commerçants (CB, mobile, WeChat, Alipay). Certification CB-EMV niveau&nbsp;3,
+                mises en production en France et DOM-TOM. Collaboration en agile avec les équipes
+                QA, Backend et Produit.
+              </p>
+              <ul class="tags">
+                <li class="tag">Kotlin</li>
+                <li class="tag">Android</li>
+                <li class="tag">EMV</li>
+                <li class="tag">Agile</li>
+              </ul>
+              <div class="card__links">
+                <a class="link" href="https://www.payxpert.fr/" target="_blank" rel="noopener">payxpert.fr</a>
+              </div>
+              <p class="card__note">Depuis déc. 2022 · Poste actuel · PayXpert, Lyon</p>
+            </div>
+          </li>
+
+          <li class="card reveal">
+            <img class="card__media" src="assets/project-pmr-web.svg" width="640" height="360"
                  alt="Aperçu de la carte web des places de stationnement PMR">
             <div class="card__body">
               <h3 class="card__title">Carte web des places PMR</h3>
@@ -153,29 +183,54 @@
                 <li class="tag">Node.js</li>
                 <li class="tag">MongoDB</li>
               </ul>
-              <div class="card__links">
-                <!-- TODO: ajouter le lien de démo et/ou du code si disponible -->
-                <a class="link" href="#" target="_blank" rel="noopener">Démo</a>
-              </div>
+              <p class="card__note">Nov. 2021 – Janv. 2024 · Projet arrêté · Site hors ligne</p>
             </div>
           </li>
 
           <li class="card reveal">
-            <img class="card__media" src="assets/project-3.svg" width="640" height="360"
-                 alt="Aperçu des applications Android pour terminaux de paiement">
+            <img class="card__media card__media--logo-dark" src="assets/ariadis-logo.png" width="640" height="360"
+                 alt="Logo Ariadis">
             <div class="card__body">
-              <h3 class="card__title">Terminaux de paiement</h3>
+              <h3 class="card__title">Armaor, logiciel armature béton</h3>
               <p class="card__text">
-                Maintenance et évolution d'applications Android embarquées sur terminaux de paiement
-                (Castles, Sunmi) en environnement fintech. Certification CB-EMV niveau&nbsp;3,
-                déploiements en France et DOM-TOM.
+                Développement Android from scratch d'une application métier pour les entreprises
+                d'armature béton : chargement des barres d'acier et éléments préfabriqués en
+                camion, gestion du stock, et aide à la pose sur chantier. Développement logiciel
+                (Pascal Object) et web (Angular 2), installation chez les clients et formation.
               </p>
               <ul class="tags">
                 <li class="tag">Kotlin</li>
                 <li class="tag">Android</li>
-                <li class="tag">EMV</li>
+                <li class="tag">Angular 2</li>
+                <li class="tag">Pascal Object</li>
               </ul>
-              <p class="card__note">Projet professionnel · PayXpert</p>
+              <div class="card__links">
+                <a class="link" href="https://www.ariadis.fr" target="_blank" rel="noopener">ariadis.fr</a>
+              </div>
+              <p class="card__note">Avr. 2018 – Déc. 2022 · Projet professionnel · Ariadis, Aix-en-Provence</p>
+            </div>
+          </li>
+
+          <li class="card reveal">
+            <img class="card__media" src="assets/project-pmr-android.png" width="640" height="360"
+                 alt="Aperçu de l'application Android de localisation des places PMR">
+            <div class="card__body">
+              <h3 class="card__title">Stationnement Handicapé (Android)</h3>
+              <p class="card__text">
+                Application d'aide aux personnes à mobilité réduite pour localiser les places de
+                stationnement PMR à proximité, avec carte et géolocalisation. Publiée sur le
+                Play&nbsp;Store (10&nbsp;000+ téléchargements).
+              </p>
+              <ul class="tags">
+                <li class="tag">Kotlin</li>
+                <li class="tag">Jetpack Compose</li>
+                <li class="tag">Google Maps</li>
+                <li class="tag">KMP</li>
+              </ul>
+              <div class="card__links">
+                <a class="link" href="https://play.google.com/store/apps/details?id=com.detoffolig.handicapcorner&hl=fr" target="_blank" rel="noopener">Google Play</a>
+              </div>
+              <p class="card__note">Depuis oct. 2016 · En cours</p>
             </div>
           </li>
         </ul>
@@ -250,7 +305,7 @@
     <section class="section" id="about">
       <div class="container about">
         <div class="about__media reveal">
-          <img class="about__img" src="assets/avatar.svg" width="220" height="220"
+          <img class="about__img" src="assets/avatar.jpg" width="220" height="220"
                alt="Portrait de Gaëtan De Toffoli">
         </div>
         <div class="about__content reveal">
@@ -258,7 +313,7 @@
           <p>
             Développeur Android basé à Lyon, actuellement Mobile Developer chez PayXpert, une
             fintech spécialisée dans les solutions de paiement. Depuis 2018, je conçois et fais
-            évoluer des applications Android — des terminaux de paiement certifiés CB-EMV aux
+            évoluer des applications Android, des terminaux de paiement certifiés CB-EMV aux
             applications grand public publiées sur le Play&nbsp;Store.
           </p>
           <p>
