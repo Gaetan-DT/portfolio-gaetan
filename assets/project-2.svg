@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Aperçu de la carte web des places PMR">
+  <rect width="640" height="360" fill="#11161d"/>
+  <rect x="1" y="1" width="638" height="358" fill="none" stroke="#30363d" stroke-width="2"/>
+  <!-- browser chrome -->
+  <rect x="40" y="140" width="560" height="180" rx="10" fill="#0a0e14" stroke="#30363d" stroke-width="2"/>
+  <circle cx="62" cy="162" r="5" fill="#34d399"/>
+  <circle cx="80" cy="162" r="5" fill="#243040"/>
+  <circle cx="98" cy="162" r="5" fill="#243040"/>
+  <!-- route line + pins -->
+  <path d="M90 280 C200 200 300 300 420 230 S560 220 560 220" fill="none" stroke="#34d399" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="90" cy="280" r="9" fill="#34d399"/>
+  <circle cx="420" cy="230" r="9" fill="#34d399"/>
+  <text x="40" y="70" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#e6edf3">Carte web PMR</text>
+  <text x="40" y="102" font-family="Inter, Arial, sans-serif" font-size="16" fill="#8b949e">React · Node.js · MongoDB</text>
+</svg>

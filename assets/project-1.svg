@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Aperçu de l'application PMR Android">
+  <rect width="640" height="360" fill="#11161d"/>
+  <rect x="1" y="1" width="638" height="358" fill="none" stroke="#30363d" stroke-width="2"/>
+  <!-- map grid -->
+  <g stroke="#243040" stroke-width="2">
+    <path d="M0 180 H640 M0 250 H640 M0 110 H640"/>
+    <path d="M160 0 V360 M320 0 V360 M480 0 V360"/>
+  </g>
+  <!-- location pin -->
+  <g transform="translate(470,150)">
+    <path d="M0 0 C-44 0 -70 34 -70 70 C-70 116 0 170 0 170 C0 170 70 116 70 70 C70 34 44 0 0 0 Z" fill="#34d399"/>
+    <circle cx="0" cy="66" r="26" fill="#11161d"/>
+  </g>
+  <text x="40" y="70" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#e6edf3">Places PMR</text>
+  <text x="40" y="102" font-family="Inter, Arial, sans-serif" font-size="16" fill="#8b949e">Kotlin · Compose · Google Maps</text>
+</svg>

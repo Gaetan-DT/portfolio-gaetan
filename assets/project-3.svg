@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" role="img" aria-label="Aperçu des applications pour terminaux de paiement">
+  <rect width="640" height="360" fill="#11161d"/>
+  <rect x="1" y="1" width="638" height="358" fill="none" stroke="#30363d" stroke-width="2"/>
+  <!-- payment terminal -->
+  <g transform="translate(430,135)">
+    <rect x="0" y="0" width="150" height="190" rx="16" fill="#0a0e14" stroke="#34d399" stroke-width="3"/>
+    <rect x="22" y="22" width="106" height="56" rx="6" fill="#34d399" opacity="0.85"/>
+    <g fill="#243040">
+      <rect x="22" y="96" width="28" height="22" rx="4"/>
+      <rect x="61" y="96" width="28" height="22" rx="4"/>
+      <rect x="100" y="96" width="28" height="22" rx="4"/>
+      <rect x="22" y="128" width="28" height="22" rx="4"/>
+      <rect x="61" y="128" width="28" height="22" rx="4"/>
+      <rect x="100" y="128" width="28" height="22" rx="4"/>
+    </g>
+  </g>
+  <text x="40" y="70" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#e6edf3">Terminaux de paiement</text>
+  <text x="40" y="102" font-family="Inter, Arial, sans-serif" font-size="16" fill="#8b949e">Android · EMV · PayXpert</text>
+</svg>
